@@ -1,7 +1,8 @@
 # Asset sources
 
 - `profile-banner-manga-v4.png`: flat charcoal and warm-white banner matching the account owner's portfolio. Manga artwork is reused from [the artwork displayed on sefafl.online](https://sefafl.online/identity/dirbustersync-manga.png) at the owner's request; layout and typography are adapted for the GitHub profile. This is not a claim of authorship of the underlying illustration.
-- `htb-profile-latest.png`: latest screenshot provided by the account owner on 16 October 2026. Season 12 position is #109. Metrics describe that screenshot, not a live feed.
+- `htb-profile-2026-12-20.png`: screenshot shared by the account owner on 20 December 2026. Season 12 position is #1758. Metrics describe that screenshot, not a live feed.
+- `htb-profile-latest.png`: previous screenshot shared by the account owner on 16 October 2026.
 - `security/splunk.svg` and `security/elastic.svg`: [Simple Icons](https://github.com/simple-icons/simple-icons), CC0; brand trademarks remain with their respective owners.
 - `security/wazuh.svg`: Wazuh wordmark embedded on the [official Wazuh website](https://wazuh.com/).
 - `security/crowdstrike.svg`: [official CrowdStrike Falcon asset](https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/images/graphics-and-illustrations/marketplace/CS_Logo_Falcon.svg).

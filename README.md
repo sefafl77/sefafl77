@@ -61,14 +61,14 @@ Security platforms of interest: detection, endpoint telemetry, and incident resp
 
 ## Hack The Box / dirbusterSync
 
-**Professional rank · Level 46**<br>
-Season 12: **Silver Tier · #109 · 175 points · 6/18 flags**
+**Professional rank · Level 55**<br>
+Season 12: **Ruby Tier · #1758 · 325 points · 10/18 flags**
 
 <p align="center">
-  <img src="assets/htb-profile-latest.png" alt="Latest HTB profile screenshot of dirbusterSync: Professional rank, Level 46; Season 12 Silver Tier, season position 109, 175 points and 6 of 18 flags" width="100%">
+  <img src="assets/htb-profile-2026-12-20.png" alt="dirbusterSync on Hack The Box: Professional rank, Level 55; Season 12 Ruby Tier, season position 1758, 325 points and 10 of 18 flags" width="100%">
 </p>
 
-<p align="center"><sub>Profile snapshot shared on 16 October 2026.</sub></p>
+<p align="center"><sub>Profile snapshot shared on 20 December 2026.</sub></p>
 
 ## Tools I use
 
